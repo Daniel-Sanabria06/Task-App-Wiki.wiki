@@ -3,8 +3,9 @@ This is a task management application (Task Manager) that uses Flutter for the f
 Esta es una aplicación de gestión de tareas (Task Manager) que utiliza Flutter para el frontend y Node.js para el backend. En el frontend, la aplicación presenta una interfaz moderna con una pantalla de bienvenida animada, un sistema de navegación deslizable y dos secciones principales: tareas pendientes y tareas completadas. Incluye funcionalidades para crear, editar y marcar tareas como completadas, con una interfaz de usuario intuitiva usando Material Design 3. El backend está construido con Node.js, maneja la persistencia de datos y proporciona una API RESTful para gestionar las operaciones CRUD de las tareas en una base de datos relacional, utilizando variables de entorno para la configuración segura y permitiendo una gestión eficiente de los datos.
 
 Task Creation:
-![New Project](https://github.com/user-attachments/assets/2fba9fef-66a0-4020-8b92-1fd97e3aca1b)
-![New+Project](https://github.com/user-attachments/assets/c8da76c3-eba8-4b9b-9c8b-1d019ce99f4a)
+
+https://github.com/user-attachments/assets/bdc14a81-04eb-4637-a98e-a70a3895f79c
+
 
 
 
