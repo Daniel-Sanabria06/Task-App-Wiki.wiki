@@ -6,15 +6,16 @@ Task Creation:
 
 https://github.com/user-attachments/assets/bdc14a81-04eb-4637-a98e-a70a3895f79c
 
+State Task:
 
-
-
-
+https://github.com/user-attachments/assets/4e093f2c-5a1d-435b-8e2e-8e13a6d41421
 
 Edit Task:
 
-
+https://github.com/user-attachments/assets/19e3832e-215d-4c28-befe-47c32ef60577
 
 Delete tasks:
+
+https://github.com/user-attachments/assets/6574a668-2a71-44f1-b167-15390f7b2cc7
 
 
