@@ -6,6 +6,8 @@ Task Creation:
 
 ![creacion](https://github.com/user-attachments/assets/572b11eb-d223-4143-9503-3d46fe7751de)
 
+![New Project](https://github.com/user-attachments/assets/4f574755-0440-4806-b35b-5a01f6f3a07d)
+
 
 Edit Task:
 
