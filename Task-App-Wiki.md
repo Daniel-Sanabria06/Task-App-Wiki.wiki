@@ -4,9 +4,7 @@ Esta es una aplicación de gestión de tareas (Task Manager) que utiliza Flutter
 
 Task Creation:
 
-https://github.com/user-attachments/assets/09a7379a-ca2f-4dbb-a346-7c72d6dc58e4
-
-![creacion](https://github.com/user-attachments/assets/917cf015-5f73-4584-be05-fd3a0b39f4c1)
+![creacion](https://github.com/user-attachments/assets/572b11eb-d223-4143-9503-3d46fe7751de)
 
 
 Edit Task:
